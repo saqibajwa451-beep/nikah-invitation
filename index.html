@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e7">
+  <meta name="description" content="A beautiful invitation to the Nikah ceremony of M Tajammal Bajwa and Sawera Khalid.">
+  <title>Nikah Invitation | M Tajammal Bajwa &amp; Sawera Khalid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <section class="intro" id="intro" aria-label="Invitation envelope">
+      <p class="eyebrow">You are cordially invited</p>
+      <h1>A Celebration of Nikah</h1>
+      <p class="intro-copy">A beautiful beginning, by the grace of Allah.</p>
+
+      <button class="envelope-button" id="openInvitation" type="button" aria-label="Open the Nikah invitation">
+        <span class="envelope-glow"></span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter">
+            <span class="letter-bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
+            <span class="letter-rule"></span>
+            <span class="letter-title">Nikah Invitation</span>
+            <span class="letter-names">M Tajammal Bajwa<br><i>&amp;</i><br>Sawera Khalid</span>
+          </span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">ب</span>
+        </span>
+        <span class="tap-hint">Tap to open</span>
+      </button>
+      <p class="intro-note">With the blessings of Allah, we invite you to share in our happiness.</p>
+    </section>
+
+    <section class="invitation" id="invitation" aria-label="Nikah invitation card" hidden>
+      <div class="card-frame">
+        <div class="card-topline">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <p class="card-kicker">With the blessings of Allah</p>
+        <h2>Nikah Ceremony</h2>
+        <div class="ornament"><span></span> ❖ <span></span></div>
+        <p class="invite-text">You are cordially invited to celebrate the Nikah ceremony of</p>
+        <h3>M Tajammal Bajwa <span>&amp;</span> Sawera Khalid</h3>
+        <div class="details">
+          <div><small>DATE</small><strong>14 December 2026</strong></div>
+          <div class="details-divider"></div>
+          <div><small>TIME</small><strong>04:00 PM</strong></div>
+        </div>
+        <p class="venue-label">Venue</p>
+        <p class="venue-name">Nasir Marriage Hall</p>
+        <p class="venue-address">Woltan Road, Lahore Cantt.</p>
+        <div class="ornament bottom-ornament"><span></span> ❖ <span></span></div>
+        <p class="dua">May Allah bless this beautiful union with love, happiness and endless blessings.</p>
+        <p class="closing">Your presence will be an honour.</p>
+        <img class="original-card" src="assets/invitation.png" alt="Original white and gold Nikah invitation card">
+      </div>
+      <button class="music-control" id="musicControl" type="button" aria-label="Play or pause background audio">
+        <span class="music-icon">♫</span><span id="musicLabel">Play background audio</span>
+      </button>
+      <p class="audio-note" id="audioNote">Add your licensed Arabic audio file as <code>audio/arabic-background.mp3</code> to enable music.</p>
+      <button class="replay" id="replay" type="button">Replay envelope animation</button>
+    </section>
+
+    <audio id="backgroundAudio" src="audio/arabic-background.mp3" preload="none" loop></audio>
+    <footer>Made with love and duas <span>✦</span> 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
